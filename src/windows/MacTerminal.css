@@ -1,0 +1,66 @@
+.mac-terminal {
+  width: 45rem;
+  height: 25rem;
+  cursor: pointer;
+  background-color: black;
+  border-radius: 0.6rem;
+  z-index: 100;
+  font-family: system-ui, sans-serif;
+  color: rgb(152, 152, 152);
+  border: 1px solid rgb(62, 61, 61);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.03), 0 20px 50px rgba(0, 0, 0, 0.55), 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+.mac-terminal .nav-terminal {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid rgb(58, 58, 58);
+  background-color: rgba(48, 48, 48, 0.6117647059);
+}
+.mac-terminal .nav-terminal .dots {
+  display: flex;
+  gap: 0.4rem;
+}
+.mac-terminal .nav-terminal .dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+.mac-terminal .nav-terminal .red {
+  background: rgb(255, 53, 53);
+}
+.mac-terminal .nav-terminal .yellow {
+  background: rgb(255, 255, 99);
+}
+.mac-terminal .nav-terminal .green {
+  background: rgb(15, 255, 91);
+}
+.mac-terminal .nav-terminal .name {
+  margin: 0 auto;
+}
+.mac-terminal .nav-terminal .name span {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.mac-terminal .nav-terminal .name img {
+  width: 17px;
+  height: 17px;
+}
+.mac-terminal .main-content {
+  width: 100%;
+  height: calc(100% - 60px);
+  flex: 1;
+  overflow-y: auto;
+  background: black;
+}
+.mac-terminal *::-webkit-scrollbar {
+  width: 5px;
+}
+.mac-terminal *::-webkit-scrollbar-thumb {
+  background: rgb(154, 154, 154);
+  border-radius: 4px;
+}/*# sourceMappingURL=MacTerminal.css.map */

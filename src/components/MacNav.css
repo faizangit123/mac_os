@@ -1,0 +1,19 @@
+nav {
+  width: 100%;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  padding-inline: 0.75rem;
+  padding-block: 0.2rem;
+  background-color: rgba(111, 111, 111, 0.4352941176);
+  backdrop-filter: blur(16px);
+  display: flex;
+  justify-content: space-between;
+}
+nav .apple-icon, nav .wifi-icon {
+  display: flex;
+  gap: 1rem;
+}
+nav .wifi-icon img {
+  width: 20px;
+  height: 20px;
+}/*# sourceMappingURL=MacNav.css.map */

@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  background: #525252;
+  color: white;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-image: url("/main-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+footer {
+  display: flex;
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translate(-50%);
+  background-color: #88888850;
+  padding-inline: 0.75rem;
+  padding-block: 0.5rem;
+  border-radius: 1rem;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  gap: 1rem;
+
+  div {
+    padding: 0.5rem;
+    color: white;
+    transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+
+    img {
+      height: 30px;
+      width: 30px;
+      color: white;
+      width: 2.5rem;
+    }
+
+    &:hover {
+      transform: scale(1.3) translateY(-35%);
+    }
+
+    &:hover+.icon,
+    &:has(+ .icon:hover) {
+      transform: scale(1.1) translateY(-15%);
+    }
+
+    &.link {
+      background: linear-gradient(to bottom right, rgb(255, 84, 255), purple);
+      border-radius: 0.5rem;
+    }
+
+    &.github,
+    &.terminal {
+      background: rgb(0, 0, 0);
+      border-radius: 0.5rem;
+    }
+
+    &.spotify {
+      background: linear-gradient(to bottom right, rgb(147, 238, 147), green);
+      border-radius: 0.5rem;
+    }
+
+    &.mail {
+      background: linear-gradient(to bottom, rgb(232, 232, 232), white);
+      border-radius: 0.5rem;
+    }
+
+    &.pdf {
+      background: linear-gradient(to bottom right, rgb(255, 79, 79), red);
+      border-radius: 0.5rem;
+    }
+
+    &.note {
+      background: linear-gradient(to bottom right, #4a4aff, blue);
+      border-radius: 0.5rem;
+    }
+  }
+}

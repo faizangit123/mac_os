@@ -1,0 +1,299 @@
+```ts
+/**
+ * @file profile.config.ts
+ * @author MD Faizan
+ * @role Full Stack Developer
+ * @summary Building scalable, production-ready web applications
+ * using React, Django, Node.js, and modern cloud workflows.
+ */
+
+// --------------------------------------------------
+// 1. ENGINEERING TOOLKIT
+// --------------------------------------------------
+
+const TECH_STACK = {
+
+  frontend: [
+    "React.js",      // Core Frontend
+    "JavaScript",    // ES6+
+    "Tailwind CSS",  // Modern UI
+    "SCSS",
+    "Bootstrap",
+    "Material UI",
+    "Vite"
+  ],
+
+  backend: [
+    "Python",
+    "Django",
+    "Django REST Framework",
+    "Node.js",
+    "JWT Authentication",
+    "REST APIs"
+  ],
+
+  databases: [
+    "PostgreSQL",
+    "MongoDB",
+    "MySQL"
+  ],
+
+  devops: [
+    "Docker",
+    "GitHub Actions",
+    "CI/CD Pipelines",
+    "Render",
+    "Vercel"
+  ],
+
+  tools: [
+    "Git",
+    "GitHub",
+    "Postman",
+    "GA4",
+    "Figma",
+    "VS Code"
+  ]
+};
+
+// --------------------------------------------------
+// 2. PROFESSIONAL EXPERIENCE
+// --------------------------------------------------
+
+class ProfessionalJourney {
+
+  /**
+   * CURRENT ROLE
+   * @company WebOrbit Solutions
+   * @location Noida Sector 14
+   * @period Feb 2026 - Present
+   */
+  public async WebOrbit_Solutions(): Promise<Impact> {
+
+    const role = "Full Stack Developer";
+
+    const responsibilities = [
+      "Developing scalable full-stack applications using React.js and Django",
+      "Building secure JWT-based authentication systems",
+      "Creating RESTful APIs for production-grade applications",
+      "Optimizing frontend performance and responsive UI architecture",
+      "Managing deployments on Render and Vercel",
+      "Working with Dockerized environments and CI/CD workflows"
+    ];
+
+    const achievements = {
+      performance: "Improved application responsiveness and API efficiency",
+      deployment: "Implemented automated CI/CD pipelines using GitHub Actions",
+      architecture: "Built modular and maintainable frontend/backend systems",
+      collaboration: "Worked closely with developers and clients on production features"
+    };
+
+    return {
+      role,
+      responsibilities,
+      achievements
+    };
+  }
+
+  // --------------------------------------------------
+  // FEATURED PROJECTS
+  // --------------------------------------------------
+
+  public featuredProjects() {
+
+    return [
+
+      {
+        name: "LearnVanta",
+        type: "Modern Video Learning Platform",
+        stack: [
+          "React.js",
+          "Django",
+          "DRF",
+          "PostgreSQL",
+          "Docker",
+          "JWT Auth"
+        ],
+
+        highlights: [
+          "Structured learning platform for Class 8–12 and college students",
+          "Watch progress tracking and continue-learning system",
+          "Favorites, playlists, notes, and smart search",
+          "CI/CD with GitHub Actions",
+          "Deployed on Vercel + Render"
+        ]
+      },
+
+      {
+        name: "Marco India",
+        type: "Business & Infrastructure Platform",
+        stack: [
+          "React.js",
+          "Python",
+          "JWT",
+          "Google OAuth",
+          "Tailwind CSS"
+        ],
+
+        highlights: [
+          "Built complete business platform for CCTV & telecom services",
+          "Implemented JWT auto-refresh with request queuing",
+          "Admin analytics dashboard with role-based access",
+          "SEO optimized with JSON-LD and Open Graph support"
+        ]
+      },
+
+      {
+        name: "SkillSync",
+        type: "Developer Progress Tracking System",
+        stack: [
+          "React.js",
+          "Django",
+          "Docker",
+          "GA4",
+          "GitHub Actions"
+        ],
+
+        highlights: [
+          "Developer analytics and milestone tracking",
+          "Production-ready API-first backend architecture",
+          "Integrated GA4 for user behavior analytics",
+          "Automated deployments using CI/CD workflows"
+        ]
+      },
+
+      {
+        name: "Remote Monitoring Portal",
+        type: "Real-Time Monitoring System",
+        stack: [
+          "React.js",
+          "FastAPI",
+          "WebSocket",
+          "Python"
+        ],
+
+        highlights: [
+          "Live system monitoring dashboard",
+          "Real-time metrics streaming using WebSockets",
+          "Role-based access control",
+          "Process management and live analytics"
+        ]
+      }
+    ];
+  }
+}
+
+// --------------------------------------------------
+// 3. ENGINEERING PHILOSOPHY
+// --------------------------------------------------
+
+const engineeringPrinciples = {
+
+  architecture: [
+    "Clean & scalable codebases",
+    "Reusable component-driven UI",
+    "API-first backend design",
+    "Secure authentication systems"
+  ],
+
+  workflow: [
+    "Version control with Git & GitHub",
+    "CI/CD automation",
+    "Dockerized development",
+    "Performance optimization"
+  ],
+
+  focus: [
+    "Production-ready applications",
+    "Responsive user experiences",
+    "Maintainable backend systems",
+    "Modern deployment workflows"
+  ]
+};
+
+// --------------------------------------------------
+// 4. EDUCATION & TRAINING
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+  [
+    "Dronacharya College of Engineering",
+    "B.Tech Computer Science & Engineering (2021 - 2025)"
+  ],
+
+  [
+    "IT Vedant Education Pvt. Ltd.",
+    "Full Stack Development Training (2025 - 2026)"
+  ],
+
+  [
+    "Kendriya Vidyalaya TP Block",
+    "Senior Secondary Education - PCM"
+  ]
+]);
+
+// --------------------------------------------------
+// 5. CERTIFICATIONS
+// --------------------------------------------------
+
+const certifications = [
+  "React Basics — Meta",
+  "Introduction to Front-End Development — Meta",
+  "Introduction to Back-End Development — Meta",
+  "Version Control — Meta",
+  "HTML5 & CSS3 — University of Michigan",
+  "Interactivity with JavaScript",
+  "Advanced Responsive Design",
+  "Web Design Capstone"
+];
+
+// --------------------------------------------------
+// 6. SYSTEM STATUS
+// --------------------------------------------------
+
+export default {
+
+  developer: "MD Faizan",
+
+  role: "Full Stack Developer",
+
+  status: "Building scalable web applications",
+
+  availability: "Open to Full-Time Opportunities",
+
+  location: "New Delhi, India",
+
+  primaryStack: [
+    "React.js",
+    "Django",
+    "Node.js",
+    "PostgreSQL",
+    "Docker"
+  ],
+
+  currentCompany: "WebOrbit Solutions",
+
+  deployedProjects: 10,
+
+  mindset: "Code. Optimize. Deploy. Repeat."
+};
+
+
+/**
+ * TERMINAL OUTPUT
+ * ---------------------------------------
+ */
+
+$ whoami
+
+> MD Faizan
+> Full Stack Developer
+> React • Django • Node.js • Docker
+> Building production-ready applications...
+> Status: Active
+> Location: New Delhi, India
+> Experience: Full Stack Engineering
+> Deployments: Vercel | Render
+> Loading Portfolio Assets... [██████████] 100%
+> Ready.
+```
