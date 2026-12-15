@@ -58,7 +58,8 @@ src/
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/faizangit123/mac_os.git
+cd mac_os
 ```
 
 Install dependencies
